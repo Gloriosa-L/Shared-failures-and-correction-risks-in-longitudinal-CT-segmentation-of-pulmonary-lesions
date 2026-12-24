@@ -1,0 +1,4 @@
+stratum,patients,targets,points,within_6mm,in_mask,same_point_both,ball_overlap,ball_qualifies
+A,39,157,33250,156,152,151,157,124
+B,32,233,49494,226,229,225,231,163
+All,71,390,82744,382,381,376,388,287

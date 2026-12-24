@@ -1,0 +1,13 @@
+mode,arm,baseline_zero,recovered,lost,zero
+cross,0,36,0,0,36
+cross,1,36,6,13,43
+cross,2,36,17,5,24
+cross,3,36,24,6,18
+cross,4,36,22,5,19
+cross,5,36,23,2,15
+five,0,36,0,0,36
+five,1,36,6,13,43
+five,2,36,17,5,24
+five,3,36,23,6,19
+five,4,36,21,6,21
+five,5,36,23,4,17

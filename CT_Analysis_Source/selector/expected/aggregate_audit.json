@@ -1,0 +1,90 @@
+{
+  "study": "post-decoding mask selection",
+  "python": "3.12.9",
+  "dependencies": {
+    "sklearn": "1.9.1",
+    "scipy": "1.18.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "verified_source_files": 157,
+  "heads": {
+    "matched_rows": 6774,
+    "max_abs_error": {
+      "quality": 5.551115123125783e-17,
+      "gain": 5.551115123125783e-17,
+      "harm": 5.551115123125783e-17,
+      "benefit": 5.551115123125783e-17,
+      "fail": 5.551115123125783e-17
+    }
+  },
+  "predictions": {
+    "matched_rows": 7020,
+    "max_abs_error": {
+      "pick": 0.0,
+      "alarm": 0.0,
+      "risk": 2.220446049250313e-16
+    }
+  },
+  "role_bindings": {
+    "train_oof": 9606,
+    "test": 4680,
+    "cal": 2094
+  },
+  "tree_count": 1750,
+  "metrics": {
+    "matched_rows": 18,
+    "matched_fields": [
+      "mean",
+      "patient",
+      "small",
+      "tiny",
+      "change",
+      "empty",
+      "zero",
+      "nonempty_zero",
+      "rescue",
+      "newzero",
+      "harm",
+      "overlap_recall_precision50",
+      "bad_fill",
+      "fn",
+      "fp",
+      "risk_brier"
+    ],
+    "max_abs_error": 3.469446951953614e-18
+  },
+  "factorial": {
+    "matched_rows": 16,
+    "matched_fields": [
+      "diff",
+      "lo",
+      "hi",
+      "pos",
+      "neg",
+      "p",
+      "loo_min",
+      "loo_max",
+      "holm"
+    ],
+    "max_abs_error": 2.7755575615628914e-17
+  },
+  "diagnostics_matched": [
+    "distinct",
+    "distinct_nonempty",
+    "initial_misses",
+    "shared_misses",
+    "historical_shared_misses",
+    "best_whole",
+    "best_disagreement",
+    "historical_mean",
+    "historical_patient_mean",
+    "historical_zero"
+  ],
+  "second_fit_byte_identical": [
+    "predictions.csv",
+    "heads.csv"
+  ],
+  "clinical_material_included": false
+}

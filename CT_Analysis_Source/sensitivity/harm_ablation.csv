@@ -1,0 +1,17 @@
+protocol,method,switched,initial_misses,recovered,strict,new_misses,loss_all,loss_270,loss_current,current_n,loss_in_people
+five,IRH000,53,17,2,1,0,13,6,6,239,9
+five,IRH001,16,17,0,0,0,2,0,1,239,2
+five,IRH010,53,17,2,1,0,13,6,6,239,9
+five,IRH011,16,17,0,0,0,2,0,1,239,2
+five,IRH100,52,17,2,1,0,12,5,5,239,9
+five,IRH101,16,17,0,0,0,2,0,1,239,2
+five,IRH110,52,17,2,1,0,12,5,5,239,9
+five,IRH111,16,17,0,0,0,2,0,1,239,2
+cross,IRH000,68,15,0,0,0,15,9,8,241,9
+cross,IRH001,35,15,0,0,0,8,4,5,241,6
+cross,IRH010,68,15,0,0,0,15,9,8,241,9
+cross,IRH011,35,15,0,0,0,8,4,5,241,6
+cross,IRH100,66,15,0,0,0,14,8,7,241,9
+cross,IRH101,34,15,0,0,0,7,3,4,241,5
+cross,IRH110,66,15,0,0,0,14,8,7,241,9
+cross,IRH111,34,15,0,0,0,7,3,4,241,5

@@ -1,0 +1,7 @@
+protocol,stratum,targets,six_qualifying,initial_misses,with_overlap,with_qualifying,shared,shared_with_near,shared_with_inside,shared_with_ball_overlap,shared_with_qualifying_ball
+five,A,157,132,7,0,0,7,7,5,7,3
+five,B,233,208,10,5,4,5,3,4,4,2
+five,All,390,340,17,5,4,12,10,9,11,5
+cross,A,157,132,7,0,0,7,7,5,7,3
+cross,B,233,208,8,4,2,4,3,3,3,2
+cross,All,390,340,15,4,2,11,10,8,10,5

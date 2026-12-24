@@ -1,0 +1,4 @@
+# Tested on CPython 3.12.9. PyMuPDF is used only for PDF validation and previews.
+matplotlib==3.11.2
+numpy==2.5.4
+PyMuPDF==2.0

@@ -1,0 +1,7 @@
+protocol,method,initial_misses,overlap_available,qualifying_available,eligible_overlap,above_threshold,nonempty,events,budget,unranked,unranked_misses,boundary_ties,detected_min,detected_max
+five,All masks,17,5,4,3,0,381,8,20,0,0,1,5,5
+five,Distinct masks,17,5,4,3,0,381,8,20,28,0,1,3,3
+five,Guarded alarm,17,5,4,3,0,381,8,20,0,0,0,3,3
+cross,All masks,15,4,2,3,0,381,6,31,0,0,1,3,3
+cross,Distinct masks,15,4,2,3,0,381,6,31,29,0,1,3,3
+cross,Guarded alarm,15,4,2,3,0,381,6,31,0,0,0,0,0
